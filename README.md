@@ -1,14 +1,14 @@
-#Agile Team Mini Project
+# Agile Team Mini Project
 
-##Team Members
--Pranjali Pawar
--Aditi Pawar
+## Team Members
+- Pranjali Pawar
+- Aditi Pawar
 
-##Tools Used
--GitHub
--Agile Board
--Markdown
+## Tools Used
+- GitHub
+- Agile Board
+- Markdown
 
-##Branching Strategy
--main:stable code
--feature branches:individual features
+## Branching Strategy
+- main:stable code
+- feature branches:individual features
